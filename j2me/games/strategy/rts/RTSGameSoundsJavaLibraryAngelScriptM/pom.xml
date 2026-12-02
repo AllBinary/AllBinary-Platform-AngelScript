@@ -12,7 +12,16 @@
 
 
 
-    <dependencies>
+    
+    <properties>
+        <cygwin.home>G:/cygwin64</cygwin.home>
+        <planned.language>angelscript</planned.language>
+        <planned.compiler>C:/angelscript_2.39.0/build/ascheck.exe</planned.compiler>
+        <planned.compiler.flags></planned.compiler.flags>
+        <planned.runtime.directory>G:/mnt/bc/mydev/workangelscript/j2me/J2SEForAngelScriptLibraryAngelScriptM/src/main/java</planned.runtime.directory>
+        <planned.fail.on.error>true</planned.fail.on.error>
+    </properties>
+<dependencies>
         <dependency>
             <groupId>junit</groupId>
             <artifactId>junit</artifactId>
@@ -37,31 +46,186 @@
             <!-- AllBinary Platform Version End -->
         </dependency>
 
+        <!-- AngelScript: ABHashtable of LogJ2MEJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>LogJ2MEJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: Control of microemu-midp-for-polyglotAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.microemu</groupId>
+            <artifactId>microemu-midp-for-polyglotAngelScript</artifactId>
+            <version>2.0.4</version>
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: AllBinaryMediaManager of NotDeviceSpecificNoMediaMIDP1LibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NotDeviceSpecificNoMediaMIDP1LibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: AndroidUtil of J2MEForJ2MEJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEForJ2MEJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: PriorityRunnable of ThreadJ2MELibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ThreadJ2MELibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: TsUtil of J2MEOnlyJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEOnlyJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: Features of GameConfigurationJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameConfigurationJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: GameStatisticsFactory of ApplicationStatisticsJ2MELibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ApplicationStatisticsJ2MELibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: HardwareFactory of NoHardwareJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoHardwareJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: OperatingSystemFactory of NoSystemJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoSystemJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: ProgressCanvasFactory of ProgressJ2MEJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ProgressJ2MEJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: TouchJ2ME of TouchJ2MENoneJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TouchJ2MENoneJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
     </dependencies>
 
+    <!-- Planned language build: PlannedLanguagePomBuildUpdater -->
     <build>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
-                <artifactId>maven-compiler-pluginAngelScript</artifactId>
+                <artifactId>maven-dependency-plugin</artifactId>
                 <version>3.8.1</version>
-                <!-- 
-                <version>2.5.1</version>
-                <version>2.3.2</version>
-                -->
-                <configuration> 
-                    <source>1.8</source>
-                    <target>1.8</target>
-                    <compilerArgument>-Xlint:all</compilerArgument>
-                    <showWarnings>true</showWarnings>
-                    <showDeprecation>true</showDeprecation>
-                </configuration>
+                <executions>
+                    <execution>
+                        <id>unpack-angelscript-dependencies</id>
+                        <phase>generate-resources</phase>
+                        <goals>
+                            <goal>unpack-dependencies</goal>
+                        </goals>
+                        <configuration>
+                            <includeScope>compile</includeScope>
+                            <includeTypes>jar</includeTypes>
+                            <excludeClassifiers>sources</excludeClassifiers>
+                            <includes>META-INF/angelscript/**</includes>
+                            <outputDirectory>${project.build.directory}/angelscript-dependencies</outputDirectory>
+                            <overWriteSnapshots>true</overWriteSnapshots>
+                        </configuration>
+                    </execution>
+                    <!-- AngelScript: the Java class path order of the dependencies (build-cygwin.sh collects their sources first one wins, like Java; the unpack above lets the last one win) -->
+                    <execution>
+                        <id>angelscript-classpath</id>
+                        <phase>generate-resources</phase>
+                        <goals>
+                            <goal>build-classpath</goal>
+                        </goals>
+                        <configuration>
+                            <includeScope>compile</includeScope>
+                            <includeTypes>jar</includeTypes>
+                            <excludeClassifiers>sources</excludeClassifiers>
+                            <outputFile>${project.build.directory}/angelscript-classpath.txt</outputFile>
+                        </configuration>
+                    </execution>
+                </executions>
             </plugin>
-
-
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>exec-maven-plugin</artifactId>
+                <version>3.5.0</version>
+                <executions>
+                    <execution>
+                        <id>compile-angelscript-sources</id>
+                        <phase>compile</phase>
+                        <goals>
+                            <goal>exec</goal>
+                        </goals>
+                        <configuration>
+                            <executable>${cygwin.home}/bin/bash.exe</executable>
+                            <arguments>
+                                <argument>${project.basedir}/build-cygwin.sh</argument>
+                                <argument>${project.basedir}/src/main/java</argument>
+                                <argument>${project.build.outputDirectory}/META-INF/angelscript</argument>
+                                <argument>${project.build.directory}/angelscript-objects</argument>
+                                <argument>${project.build.directory}/angelscript-dependencies/META-INF/angelscript</argument>
+                                <argument>${planned.runtime.directory}</argument>
+                                <argument>${planned.compiler}</argument>
+                                <argument>${planned.compiler.flags}</argument>
+                                <argument>${project.artifactId}</argument>
+                                <argument>${planned.fail.on.error}</argument>
+                            </arguments>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-source-plugin</artifactId>
+                <version>3.3.1</version>
                 <executions>
                     <execution>
                         <id>attach-sources</id>
@@ -72,7 +236,6 @@
                 </executions>
             </plugin>
         </plugins>
-
     </build>
 
 </project>

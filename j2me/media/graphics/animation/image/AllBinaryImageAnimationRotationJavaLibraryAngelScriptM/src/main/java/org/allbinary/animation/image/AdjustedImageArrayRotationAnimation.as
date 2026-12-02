@@ -82,5 +82,7 @@ namespace AdjustedImageArrayRotationAnimation
     {
         return AdjustedImageArrayRotationAnimation().jinit_AdjustedImageArrayRotationAnimation(imageArray, angleInfo, totalAngle, -(imageArray[0].getWidth() >>> 2), -(imageArray[0].getHeight() >>> 2), animationBehavior);
     }
+
+    ImageArrayRotationAnimation@ createAnimation(JObject@ object, AnimationBehavior@ animationBehavior) { return ImageArrayRotationAnimation::createAnimation(object, animationBehavior); }
 }
 

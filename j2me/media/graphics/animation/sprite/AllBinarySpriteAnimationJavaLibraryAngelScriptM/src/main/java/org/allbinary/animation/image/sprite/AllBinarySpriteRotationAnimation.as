@@ -21,7 +21,7 @@ class AllBinarySpriteRotationAnimation : HackRotationSpriteIndexedAnimation
 
     AllBinarySpriteRotationAnimation@ jinit_AllBinarySpriteRotationAnimation(Sprite@ sprite, Image@ image, AnimationBehavior@ animationBehavior)
     {
-        this.jinit_HackRotationSpriteIndexedAnimation(sprite, image, AngleInfo::getInstance(int16((AngleFactory::getInstance().TOTAL_ANGLE / sprite.getRawFrameCount()))), animationBehavior);
+        this.jinit_HackRotationSpriteIndexedAnimation(sprite, image, AngleInfo::getInstance(int16((int(AngleFactory::getInstance().TOTAL_ANGLE) / sprite.getRawFrameCount()))), animationBehavior);
         this.angleInfo.adjustAngle(this.sprite.getFrame());
         return this;
     }

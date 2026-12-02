@@ -41,7 +41,7 @@ class CustomTextAnimation : TextAnimation, TextInterface
         this.jinit_TextAnimation(text, animationBehavior);
         this.jfields_CustomTextAnimation();
         this.fontSize = fontSize;
-        @this.font = Font::getFont(Font::FACE_SYSTEM, Font::STYLE_PLAIN, fontSize);
+        @this.font = Font::getFont_jstatic(Font::FACE_SYSTEM, Font::STYLE_PLAIN, fontSize);
         return this;
     }
     
@@ -62,7 +62,7 @@ class CustomTextAnimation : TextAnimation, TextInterface
             jthrow(RuntimeException().jinit_RuntimeException());
         }
         this.hasChanged = true;
-        @this.font = Font::getFont(Font::FACE_SYSTEM, Font::STYLE_PLAIN, int(jdoubleToInt((float(this.fontSize) * scaleX))));
+        @this.font = Font::getFont_jstatic(Font::FACE_SYSTEM, Font::STYLE_PLAIN, int(jdoubleToInt((float(this.fontSize) * scaleX))));
     }
     
 

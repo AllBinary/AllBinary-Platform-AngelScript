@@ -49,7 +49,7 @@ class MineCountedPickedUpLayerInterfaceFactory : CountedPickedUpLayerInterfaceFa
         AllBinaryLayer@ sourceLayerInterface = cast<AllBinaryLayer>(hashtable.get(this.smallIntegerSingletonFactory_MineCountedPickedUpLayerInterfaceFactory.getAt(0)));
         JInteger@ angle = cast<JInteger>(hashtable.get(this.smallIntegerSingletonFactory_MineCountedPickedUpLayerInterfaceFactory.getAt(1)));
         ScoreableInterface@ scoreableInterface = cast<ScoreableInterface>(sourceLayerInterface);
-        return this.weaponLayerCircularStaticPool_MineCountedPickedUpLayerInterfaceFactory.getInstanceWeaponLayer(sourceLayerInterface, x, y, z, int(angle.intValue()), 0, this.weaponProperties_MineCountedPickedUpLayerInterfaceFactory, scoreableInterface);
+        return this.weaponLayerCircularStaticPool_MineCountedPickedUpLayerInterfaceFactory.getInstanceWeaponLayer(sourceLayerInterface, x, y, z, angle.intValue(), 0, this.weaponProperties_MineCountedPickedUpLayerInterfaceFactory, scoreableInterface);
     }
 }
 

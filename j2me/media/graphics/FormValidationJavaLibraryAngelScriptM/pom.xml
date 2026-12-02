@@ -158,6 +158,114 @@
         </dependency>
         -->
 
+        <!-- AngelScript: GameStatisticsFactory of ApplicationStatisticsJ2MELibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ApplicationStatisticsJ2MELibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to ApplicationStatisticsJ2MELibraryAngelScript) of TempBaseJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TempBaseJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to ApplicationStatisticsJ2MELibraryAngelScript) of ThreadJ2MELibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ThreadJ2MELibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: HardwareFactory of NoHardwareJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoHardwareJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: KeyValuePersistance of GameConfigurationJ2MEJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameConfigurationJ2MEJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: MultiPlayerGameFeatureFactory of TempJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TempJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: OpenGLESGraphics of OpenGLESBaseJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLESBaseJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to OpenGLESBaseJavaLibraryAngelScript) of GameConfigurationJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameConfigurationJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to OpenGLESBaseJavaLibraryAngelScript) of J2MEOnlyJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEOnlyJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to OpenGLESBaseJavaLibraryAngelScript) of NoSystemJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoSystemJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to OpenGLESBaseJavaLibraryAngelScript) of TouchJ2MENoneJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TouchJ2MENoneJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: SWTJOGLProcessor of J2MEForJ2MEJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEForJ2MEJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
     </dependencies>
 
     <!-- Planned language build: PlannedLanguagePomBuildUpdater -->
@@ -181,6 +289,20 @@
                             <includes>META-INF/angelscript/**</includes>
                             <outputDirectory>${project.build.directory}/angelscript-dependencies</outputDirectory>
                             <overWriteSnapshots>true</overWriteSnapshots>
+                        </configuration>
+                    </execution>
+                    <!-- AngelScript: the Java class path order of the dependencies (build-cygwin.sh collects their sources first one wins, like Java; the unpack above lets the last one win) -->
+                    <execution>
+                        <id>angelscript-classpath</id>
+                        <phase>generate-resources</phase>
+                        <goals>
+                            <goal>build-classpath</goal>
+                        </goals>
+                        <configuration>
+                            <includeScope>compile</includeScope>
+                            <includeTypes>jar</includeTypes>
+                            <excludeClassifiers>sources</excludeClassifiers>
+                            <outputFile>${project.build.directory}/angelscript-classpath.txt</outputFile>
                         </configuration>
                     </execution>
                 </executions>

@@ -71,16 +71,16 @@ class AngleIncrementInfo : JObjectBase
     int getClosestGeneralDirection(int16 angle)
     {
         JInteger@ closestDirection = SmallIntegerSingletonFactory::getInstance().getAt(360);
-        if (this.UP_FRAME.intValue() - angle < closestDirection.intValue() - angle) {
+        if (this.UP_FRAME.intValue() - int(angle) < closestDirection.intValue() - int(angle)) {
             @closestDirection = this.UP_FRAME;
         }
-        if (this.DOWN_FRAME.intValue() - angle < closestDirection.intValue() - angle) {
+        if (this.DOWN_FRAME.intValue() - int(angle) < closestDirection.intValue() - int(angle)) {
             @closestDirection = this.DOWN_FRAME;
         }
-        if (this.LEFT_FRAME.intValue() - angle < closestDirection.intValue() - angle) {
+        if (this.LEFT_FRAME.intValue() - int(angle) < closestDirection.intValue() - int(angle)) {
             @closestDirection = this.LEFT_FRAME;
         }
-        if (this.RIGHT_FRAME.intValue() - angle < closestDirection.intValue() - angle) {
+        if (this.RIGHT_FRAME.intValue() - int(angle) < closestDirection.intValue() - int(angle)) {
             @closestDirection = this.RIGHT_FRAME;
         }
         return closestDirection.intValue();

@@ -99,7 +99,7 @@ class BaseImageAnimationFactory : JObjectBase, AnimationInterfaceFactoryInterfac
         StringMaker@ stringBuffer = StringMaker().jinit_StringMaker();
         stringBuffer.append(JObjectBase::toString());
         stringBuffer.append(commonLabels.HEIGHT_LABEL);
-        stringBuffer.appendint(int(this.image_BaseImageAnimationFactory.getHeight()));
+        stringBuffer.appendint(this.image_BaseImageAnimationFactory.getHeight());
         stringBuffer.append(commonSeps.SPACE);
         stringBuffer.append(this.animationFactoryInitializationVisitor.toString());
         return stringBuffer.toString();

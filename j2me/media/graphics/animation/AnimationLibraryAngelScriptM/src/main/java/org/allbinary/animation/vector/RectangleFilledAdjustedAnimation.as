@@ -15,7 +15,7 @@
 // Generated Code Do Not Modify
 // package org.allbinary.animation.vector
 
-class RectangleFilledAdjustedAnimation : RectangleFilledAnimation, ColorCompositeInterface
+class RectangleFilledAdjustedAnimation : RectangleFilledAnimation
 {
     int offsetX_RectangleFilledAdjustedAnimation;
     int offsetY_RectangleFilledAdjustedAnimation;

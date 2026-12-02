@@ -15,7 +15,7 @@
 // Generated Code Do Not Modify
 // package org.allbinary.graphics.form
 
-class CommandCurrentSelectionForm : ScrollCurrentSelectionForm, UpdateMyFontInterface
+class CommandCurrentSelectionForm : ScrollCurrentSelectionForm
 {
     Animation@[]@ selectedAnimationArray;
     Animation@[]@ unSelectedAnimationArray;

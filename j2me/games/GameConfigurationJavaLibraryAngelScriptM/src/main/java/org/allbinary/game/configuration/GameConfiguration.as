@@ -44,7 +44,7 @@ class GameConfiguration : JObjectBase
         @this.value_GameConfiguration = this.getDefaultValue();
         this.setMinValue(minValue);
         this.setMaxValue(maxValue);
-        GameConfigurationSingleton::getInstance().getHashtable().put(this.getName(), this);
+        GameConfigurationSingleton::getInstance().getHashtable().put(jbox(this.getName()), this);
         return this;
     }
     
@@ -54,7 +54,7 @@ class GameConfiguration : JObjectBase
         if (this.value_GameConfiguration !is value) {
             JInteger@ oldValue = this.value_GameConfiguration;
             @this.value_GameConfiguration = value;
-            GameFeatureEventHandler::getInstance().fireEvent(GameFeatureEvent().jinit_GameFeatureEvent(this, StringMaker().jinit_StringMaker().append(this.name_GameConfiguration).append(" value: from: ").appendint(int(oldValue.intValue())).append(" to ").appendint(int(this.value_GameConfiguration.intValue())).toString()));
+            GameFeatureEventHandler::getInstance().fireEvent(GameFeatureEvent().jinit_GameFeatureEvent(this, StringMaker().jinit_StringMaker().append(this.name_GameConfiguration).append(" value: from: ").appendint(oldValue.intValue()).append(" to ").appendint(this.value_GameConfiguration.intValue()).toString()));
         }
     }
     
@@ -125,13 +125,13 @@ class GameConfiguration : JObjectBase
         stringBuffer.append("Name: ");
         stringBuffer.append(this.name_GameConfiguration);
         stringBuffer.append(" Min: ");
-        stringBuffer.appendint(int(this.getMinValue().intValue()));
+        stringBuffer.appendint(this.getMinValue().intValue());
         stringBuffer.append(" Max: ");
-        stringBuffer.appendint(int(this.getMaxValue().intValue()));
+        stringBuffer.appendint(this.getMaxValue().intValue());
         stringBuffer.append(" Value: ");
-        stringBuffer.appendint(int(this.getValue().intValue()));
+        stringBuffer.appendint(this.getValue().intValue());
         stringBuffer.append(" Default: ");
-        stringBuffer.appendint(int(this.getDefaultValue().intValue()));
+        stringBuffer.appendint(this.getDefaultValue().intValue());
         stringBuffer.append(" Modifiable: ");
         stringBuffer.appendboolean(this.isModifiable().booleanValue());
         return stringBuffer.toString();

@@ -61,9 +61,9 @@ class GameConfigurationUtil : JObjectBase
         stringBuffer.append(this.GAUGE_UPDATE_GameConfigurationUtil);
         stringBuffer.append(gameConfiguration.getName());
         stringBuffer.append(this.FROM_GameConfigurationUtil);
-        stringBuffer.appendint(int(gameConfiguration.getValue().intValue()));
+        stringBuffer.appendint(gameConfiguration.getValue().intValue());
         stringBuffer.append(this.TO_GameConfigurationUtil);
-        stringBuffer.appendint(int(value.intValue()));
+        stringBuffer.appendint(value.intValue());
         this.logUtil.putF(stringBuffer.toString(), this, this.commonStrings_GameConfigurationUtil.UPDATE);
         gameConfiguration.setValue(value);
     }
@@ -77,7 +77,7 @@ class GameConfigurationUtil : JObjectBase
         stringBuffer.append("Gauge Default: ");
         stringBuffer.append(gameConfiguration.getName());
         stringBuffer.append(this.TO_GameConfigurationUtil);
-        stringBuffer.appendint(int(gameConfiguration.getDefaultValue().intValue()));
+        stringBuffer.appendint(gameConfiguration.getDefaultValue().intValue());
         this.logUtil.putF(stringBuffer.toString(), this, "setDefault");
         gauge.setValue(gameConfiguration.getDefaultValue().intValue() - gameConfiguration.getMinValue().intValue());
         gameConfiguration.setValue(gameConfiguration.getDefaultValue());

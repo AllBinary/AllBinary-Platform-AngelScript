@@ -73,13 +73,13 @@ class BaseResourceAnimationInterfaceFactoryInterfaceFactory : JObjectBase, Featu
         if (this.hashtable_BaseResourceAnimationInterfaceFactoryInterfaceFactory.containsKey(jbox(resource))) {
             jthrow(Exception().jinit_Exception(StringMaker().jinit_StringMaker().append("Resource Already Created: ").append(resource).toString()));
         }
-        this.hashtable_BaseResourceAnimationInterfaceFactoryInterfaceFactory.put(resource, animationInterfaceFactoryInterface);
+        this.hashtable_BaseResourceAnimationInterfaceFactoryInterfaceFactory.put(jbox(resource), animationInterfaceFactoryInterface);
     }
     
 
     BasicAnimationInterfaceFactoryInterface@ getBasicAnimationInterfaceFactoryInstance(string resource)
     {
-        JObject@ basicAnimationInterfaceFactoryInterfaceCanBeNull = this.hashtable_BaseResourceAnimationInterfaceFactoryInterfaceFactory.get(resource);
+        JObject@ basicAnimationInterfaceFactoryInterfaceCanBeNull = this.hashtable_BaseResourceAnimationInterfaceFactoryInterfaceFactory.get(jbox(resource));
         if (basicAnimationInterfaceFactoryInterfaceCanBeNull is null) {
             return NullAnimationFactory::NULL_NOT_FOR_USE_ANIMATION_FACTORY;
         }
@@ -89,7 +89,7 @@ class BaseResourceAnimationInterfaceFactoryInterfaceFactory : JObjectBase, Featu
 
     Rectangle@ getRectangle(string resource)
     {
-        JObject@ rectangleCanBeNull = this.rectangleHashtable_BaseResourceAnimationInterfaceFactoryInterfaceFactory.get(resource);
+        JObject@ rectangleCanBeNull = this.rectangleHashtable_BaseResourceAnimationInterfaceFactoryInterfaceFactory.get(jbox(resource));
         if (rectangleCanBeNull is null) {
             return RectangleFactory::SINGLETON;
         }
@@ -99,13 +99,13 @@ class BaseResourceAnimationInterfaceFactoryInterfaceFactory : JObjectBase, Featu
 
     void addRectangle(string resource, Rectangle@ rectangle)
     {
-        this.rectangleHashtable_BaseResourceAnimationInterfaceFactoryInterfaceFactory.put(resource, rectangle);
+        this.rectangleHashtable_BaseResourceAnimationInterfaceFactoryInterfaceFactory.put(jbox(resource), rectangle);
     }
     
 
     Rectangle@[]@[]@ getRectangleArrayOfArrays(string resource)
     {
-        JObject@ valueCanBeNull = this.rectangleArrayOfArraysHashtable_BaseResourceAnimationInterfaceFactoryInterfaceFactory.get(resource);
+        JObject@ valueCanBeNull = this.rectangleArrayOfArraysHashtable_BaseResourceAnimationInterfaceFactoryInterfaceFactory.get(jbox(resource));
         if (valueCanBeNull !is null) {
             Rectangle@[]@[]@ rectangleArrayOfArrays = cast<array<Rectangle@[]@>>(jrefOf(valueCanBeNull));
             return rectangleArrayOfArrays;
@@ -118,7 +118,7 @@ class BaseResourceAnimationInterfaceFactoryInterfaceFactory : JObjectBase, Featu
 
     void addRectangleArrayOfArrays(string resource, Rectangle@[]@[]@ rectangleArrayOfArrays)
     {
-        this.rectangleArrayOfArraysHashtable_BaseResourceAnimationInterfaceFactoryInterfaceFactory.put(resource, jboxRef(ref(@rectangleArrayOfArrays)));
+        this.rectangleArrayOfArraysHashtable_BaseResourceAnimationInterfaceFactoryInterfaceFactory.put(jbox(resource), jboxRef(ref(@rectangleArrayOfArrays)));
     }
     
 

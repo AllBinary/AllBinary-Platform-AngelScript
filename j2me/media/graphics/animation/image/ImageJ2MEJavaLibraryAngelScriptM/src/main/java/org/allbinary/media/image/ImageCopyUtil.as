@@ -74,8 +74,8 @@ class ImageCopyUtil : JObjectBase
             this.logUtil.put(this.NO_COPY_ImageCopyUtil, this, this.commonStrings_ImageCopyUtil.CONSTRUCTOR, Exception().jinit_Exception());
             return originalImage;
         }
-        int newWidth = int((originalImage.getWidth() * canvasScale));
-        int newHeight = int((originalImage.getHeight() * canvasScale));
+        int newWidth = int(jdoubleToInt((float(originalImage.getWidth()) * canvasScale)));
+        int newHeight = int(jdoubleToInt((float(originalImage.getHeight()) * canvasScale)));
         if (resize) {
             if (newWidth < newHeight) {
                 newWidth = newHeight;

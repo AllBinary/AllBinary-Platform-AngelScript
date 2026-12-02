@@ -31,7 +31,7 @@ class GameConfigurationSingleton : JObjectBase
 
     GameConfiguration@ getInstanceByName(string name)
     {
-        return cast<GameConfiguration>(this.hashtable_GameConfigurationSingleton.get(name));
+        return cast<GameConfiguration>(this.hashtable_GameConfigurationSingleton.get(jbox(name)));
     }
     
 

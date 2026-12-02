@@ -82,7 +82,7 @@ class TsUtil : JObjectBase
 
     ClassLoader@ getClassClassLoader(JObject@ anyType)
     {
-        return jClassName(anyType).getClassLoader();
+        return jclass_getClassLoader(jClassName(anyType));
     }
     
 

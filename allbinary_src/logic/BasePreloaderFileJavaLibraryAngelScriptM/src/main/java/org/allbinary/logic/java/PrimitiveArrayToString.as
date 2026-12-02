@@ -28,7 +28,7 @@ namespace PrimitiveArrayToString
 {
     
 
-    string toString(float[]@ floats)
+    string toString_jstatic(float[]@ floats)
     {
         StringMaker@ stringBuffer = StringMaker().jinit_StringMaker();
         for (int index = 0; index < int(floats.length()); index++) {

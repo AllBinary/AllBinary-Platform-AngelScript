@@ -41,7 +41,7 @@ class InGameFeatureChoiceGroups : JObjectBase
 
     void add(string name, BasicArrayList@ list)
     {
-        this.hashtable_InGameFeatureChoiceGroups.put(name, list);
+        this.hashtable_InGameFeatureChoiceGroups.put(jbox(name), list);
     }
 }
 

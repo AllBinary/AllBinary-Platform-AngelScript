@@ -59,13 +59,13 @@ namespace Feature
 
     Feature@ getInstance(string name)
     {
-        return cast<Feature>(Feature::hashtable.get(name));
+        return cast<Feature>(Feature::hashtable.get(jbox(name)));
     }
     
 
     void add(string name, Feature@ gameFeature)
     {
-        Feature::hashtable.put(name, gameFeature);
+        Feature::hashtable.put(jbox(name), gameFeature);
     }
 }
 

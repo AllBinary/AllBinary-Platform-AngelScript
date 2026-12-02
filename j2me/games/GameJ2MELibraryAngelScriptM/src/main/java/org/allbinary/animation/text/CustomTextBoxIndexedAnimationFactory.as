@@ -44,7 +44,7 @@ class CustomTextBoxIndexedAnimationFactory : JObjectBase, AnimationInterfaceFact
     {
         ABToGBUtil@ abToGBUtil = ABToGBUtil::getInstance();
         AllBinaryGameCanvas@ abCanvas = cast<AllBinaryGameCanvas>(abToGBUtil.abCanvas);
-        Font@ font = Font::getFont(Font::FACE_SYSTEM, Font::STYLE_PLAIN, this.scaleProperties.scaleHeight);
+        Font@ font = Font::getFont_jstatic(Font::FACE_SYSTEM, Font::STYLE_PLAIN, this.scaleProperties.scaleHeight);
         CustomTextBox@ customTextBox = CustomTextBox2().jinit_CustomTextBox2(abCanvas.getCustomCommandListener(), StringUtil::getInstance().EMPTY_STRING, StringUtil::getInstance().EMPTY_STRING, this.maxLength_CustomTextBoxIndexedAnimationFactory, TextField::ANY, font, abCanvas.getLayerManager().getBackgroundBasicColor(), abCanvas.getLayerManager().getForegroundBasicColor());
         return CustomTextBoxIndexedAnimation().jinit_CustomTextBoxIndexedAnimation(customTextBox);
     }

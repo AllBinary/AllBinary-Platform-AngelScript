@@ -344,7 +344,7 @@ namespace RecordStoreHighScores
         JObject@ highScoresCanBeNull = RecordStoreHighScores::hashTable.get(jbox(highScoreName));
         if (highScoresCanBeNull is null) {
             HighScores@ highScores = RecordStoreHighScores().jinit_RecordStoreHighScores(abeClientInformation, gameInfo, highScoreName, heading, columnTwoHeading, recordComparatorInterface);
-            RecordStoreHighScores::hashTable.put(highScores.getName(), highScores);
+            RecordStoreHighScores::hashTable.put(jbox(highScores.getName()), highScores);
             return highScores;
         }
         return cast<HighScores>(highScoresCanBeNull);

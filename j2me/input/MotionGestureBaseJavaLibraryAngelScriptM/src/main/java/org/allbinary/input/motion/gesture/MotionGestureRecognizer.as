@@ -103,7 +103,7 @@ class MotionGestureRecognizer : JObjectBase
         this.line_MotionGestureRecognizer.setP1(this.previous_MotionGestureRecognizer);
         this.line_MotionGestureRecognizer.setP2(current);
         int minimumMotionGesture = MotionGestureConfigurationFactory::getInstance().getMinimumMotionGesture();
-        if (this.j2seMath_MotionGestureRecognizer.abs(float(this.line_MotionGestureRecognizer.getDeltaX())) < float(minimumMotionGesture) && this.j2seMath_MotionGestureRecognizer.abs(float(this.line_MotionGestureRecognizer.getDeltaY())) < float(minimumMotionGesture)) {
+        if (this.j2seMath_MotionGestureRecognizer.abs(float(this.line_MotionGestureRecognizer.getDeltaX())) < minimumMotionGesture && this.j2seMath_MotionGestureRecognizer.abs(float(this.line_MotionGestureRecognizer.getDeltaY())) < minimumMotionGesture) {
             @this.intermediate_MotionGestureRecognizer = current;
             return;
         }

@@ -33,7 +33,7 @@ class GameConfigurationTextInput : JObjectBase
         this.jfields_GameConfigurationTextInput();
         this.setText(text);
         this.setLabel(label);
-        GameConfigurationTextInput::hashtable.put(this.getLabel(), this);
+        GameConfigurationTextInput::hashtable.put(jbox(this.getLabel()), this);
         return this;
     }
     

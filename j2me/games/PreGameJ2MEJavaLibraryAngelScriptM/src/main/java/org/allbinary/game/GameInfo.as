@@ -130,11 +130,11 @@ class GameInfo : JObjectBase
     ABHashtable@ toHashtable()
     {
         ABHashtable@ hashtable = StdUtil::getInstance().createHashtable();
-        hashtable.put(this.gameInfoData_GameInfo.GAME_TYPE, this.getGameType().toString());
-        hashtable.put(this.gameInfoData_GameInfo.GAME_MODE, this.gameMode_GameInfo.toString());
-        hashtable.put(this.gameInfoData_GameInfo.PLAYER_TYPE, this.playerType_GameInfo.toString());
-        hashtable.put(this.gameInfoData_GameInfo.HIGHEST_LEVEL, Integer::toString(this.getHighestLevel()));
-        hashtable.put(this.gameInfoData_GameInfo.CURRENT_LEVEL, Integer::toString(this.currentLevel_GameInfo));
+        hashtable.put(jbox(this.gameInfoData_GameInfo.GAME_TYPE), jbox(this.getGameType().toString()));
+        hashtable.put(jbox(this.gameInfoData_GameInfo.GAME_MODE), jbox(this.gameMode_GameInfo.toString()));
+        hashtable.put(jbox(this.gameInfoData_GameInfo.PLAYER_TYPE), jbox(this.playerType_GameInfo.toString()));
+        hashtable.put(jbox(this.gameInfoData_GameInfo.HIGHEST_LEVEL), jbox(Integer::toString(this.getHighestLevel())));
+        hashtable.put(jbox(this.gameInfoData_GameInfo.CURRENT_LEVEL), jbox(Integer::toString(this.currentLevel_GameInfo)));
         return hashtable;
     }
     

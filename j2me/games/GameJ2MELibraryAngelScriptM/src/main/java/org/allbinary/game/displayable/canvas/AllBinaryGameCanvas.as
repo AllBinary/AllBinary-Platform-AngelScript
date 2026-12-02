@@ -974,7 +974,7 @@ class AllBinaryGameCanvas : RunnableCanvas, AllBinaryGameCanvasInterface, GameCa
     {
         ABHashtable@ hashtable = this.stdUtil.createHashtable();
         int level = this.gameLayerManager.getGameInfo().getCurrentLevel();
-        hashtable.put(GameInfo::LEVEL_NAME, Integer::toString(level));
+        hashtable.put(jbox(GameInfo::LEVEL_NAME), jbox(Integer::toString(level)));
         this.logUtil.putF(StringMaker().jinit_StringMaker().append("End: ").append(this.stringUtil.toString(hashtable)).toString(), this, "getCurrentStateHashtable");
         return hashtable;
     }

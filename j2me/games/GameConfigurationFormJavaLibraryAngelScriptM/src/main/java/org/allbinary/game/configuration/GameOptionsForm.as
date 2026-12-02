@@ -54,7 +54,7 @@ class GameOptionsForm : CommandForm
         string key = OrientationData::getInstance().ORIENTATION_SENSOR_INPUT;
         ABHashtable@ hashtable = GameFeatureChoiceGroups::getExclusiveInstance().get();
         if (hashtable !is null) {
-            JObject@ listCanBeNull = hashtable.get(key);
+            JObject@ listCanBeNull = hashtable.get(jbox(key));
             if (listCanBeNull !is null) {
                 BasicArrayList@ list = cast<BasicArrayList>(listCanBeNull);
                 if (list.contains(SensorFeatureFactory::getInstance().SIMULATED_ORIENTATION_SENSORS)) {
@@ -127,7 +127,7 @@ class GameOptionsForm : CommandForm
         GameConfigurationUtil::getInstance().updateCompetitionValue();
         ABHashtable@ hashtable = StdUtil::getInstance().createHashtable();
         GameConfiguration@ SCALE = GameConfigurationCentral::getInstance().SCALE;
-        hashtable.put(SCALE.getName(), Integer::toString(SCALE.getValue().intValue()));
+        hashtable.put(jbox(SCALE.getName()), jbox(Integer::toString(SCALE.getValue().intValue())));
         KeyValuePersistance@ keyValuePersistance = GameConfigurationPersistanceSingleton::getInstance();
         keyValuePersistance.clear();
         keyValuePersistance.loadAll(abeClientInformation);

@@ -63,7 +63,7 @@
         <module>../../../../workangelscript/j2me/media/graphics/FormJSEJavaLibraryAngelScriptM</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryAngelScriptM</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryAngelScriptM</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryAngelScriptM</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryAngelScriptM</module>-->
 

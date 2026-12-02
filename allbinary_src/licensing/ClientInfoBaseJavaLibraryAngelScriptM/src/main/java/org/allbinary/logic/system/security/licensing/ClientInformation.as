@@ -113,17 +113,17 @@ class ClientInformation : JObjectBase, AbeClientInformationInterface
         AbeClientInformationData@ abeClientInformationData = AbeClientInformationData::getInstance();
         GenericOperatingSystem@ genericOperatingSystem = this.getOperatingSystemInterface();
         ABHashtable@ clientInfoHashtable = StdUtil::getInstance().createHashtable();
-        clientInfoHashtable.put(abeClientInformationData.NAME, this.name_ClientInformation);
-        clientInfoHashtable.put(abeClientInformationData.VERSION, this.version_ClientInformation);
-        clientInfoHashtable.put(abeClientInformationData.SPECIALNAME, this.specialName_ClientInformation);
-        clientInfoHashtable.put(abeClientInformationData.LICENSEID, this.getLicenseId());
-        clientInfoHashtable.put(abeClientInformationData.OSNAME, genericOperatingSystem.getName());
-        clientInfoHashtable.put(abeClientInformationData.OSARCH, genericOperatingSystem.getArch());
-        clientInfoHashtable.put(abeClientInformationData.OSVERSION, genericOperatingSystem.getVersion());
-        clientInfoHashtable.put(abeClientInformationData.OS, genericOperatingSystem.toString());
+        clientInfoHashtable.put(jbox(abeClientInformationData.NAME), jbox(this.name_ClientInformation));
+        clientInfoHashtable.put(jbox(abeClientInformationData.VERSION), jbox(this.version_ClientInformation));
+        clientInfoHashtable.put(jbox(abeClientInformationData.SPECIALNAME), jbox(this.specialName_ClientInformation));
+        clientInfoHashtable.put(jbox(abeClientInformationData.LICENSEID), jbox(this.getLicenseId()));
+        clientInfoHashtable.put(jbox(abeClientInformationData.OSNAME), jbox(genericOperatingSystem.getName()));
+        clientInfoHashtable.put(jbox(abeClientInformationData.OSARCH), jbox(genericOperatingSystem.getArch()));
+        clientInfoHashtable.put(jbox(abeClientInformationData.OSVERSION), jbox(genericOperatingSystem.getVersion()));
+        clientInfoHashtable.put(jbox(abeClientInformationData.OS), jbox(genericOperatingSystem.toString()));
         HardwareInterface@ hardwareInterface = SystemHardwareFactory::getInstance_jstatic().getInstance(genericOperatingSystem);
         string hardwareString = hardwareInterface.toString();
-        clientInfoHashtable.put(abeClientInformationData.HARDWARE, hardwareString);
+        clientInfoHashtable.put(jbox(abeClientInformationData.HARDWARE), jbox(hardwareString));
         return clientInfoHashtable;
     }
     

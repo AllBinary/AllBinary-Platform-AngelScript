@@ -70,7 +70,7 @@ class KeyValuePersistance : BasicPersitance
                         name = inputStream.readUTF();
                         inputStream.readUTF();
                         value = inputStream.readUTF();
-                        hashtable.put(name, value);
+                        hashtable.put(jbox(name), jbox(value));
                     }
                     this.valueList.add(hashtable);
                     this.idList.add(smallIntegerSingletonFactory.getAt(id));

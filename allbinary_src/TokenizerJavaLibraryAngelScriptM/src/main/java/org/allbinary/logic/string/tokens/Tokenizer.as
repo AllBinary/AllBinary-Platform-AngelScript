@@ -101,7 +101,7 @@ class Tokenizer : JObjectBase
             string_ = jstringOf(stringVector.objectArray[index]);
             end = String::indexOf(string_, this.sep_Tokenizer);
             if (end >= 0) {
-                tokenHashtable.put(String::substring(string_, 0, end), String::substring(string_, end + 1, int(string_.length())));
+                tokenHashtable.put(jbox(String::substring(string_, 0, end)), jbox(String::substring(string_, end + 1, int(string_.length()))));
             }
         }
         return tokenHashtable;

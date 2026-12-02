@@ -532,7 +532,7 @@ class GameMidlet : ProgressMidlet, CommandListener
     {
         ThreadFactoryUtil@ threadFactoryUtil = ThreadFactoryUtil::getInstance();
         @this.thread_GameMidlet = threadFactoryUtil.getInstanceGameCanvasRunnable(this.allbinaryGameCanvasRunnableInterface_GameMidlet);
-        this.logUtil.putF(StringMaker().jinit_StringMaker().append("Thread Priority: ").appendint(int(this.thread_GameMidlet.getPriority())).toString(), this, "startGameCanvasRunnableInterface");
+        this.logUtil.putF(StringMaker().jinit_StringMaker().append("Thread Priority: ").appendint(this.thread_GameMidlet.getPriority()).toString(), this, "startGameCanvasRunnableInterface");
         this.allbinaryGameCanvasRunnableInterface_GameMidlet.setThread(this.thread_GameMidlet);
         threadFactoryUtil.start(this.thread_GameMidlet);
     }

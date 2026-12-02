@@ -50,7 +50,7 @@ class CustomTextAnimationFactory : JObjectBase, AnimationInterfaceFactoryInterfa
         this.scaleProperties.scaleHeight = fontSize - (fontSize / 4);
         this.initScaleHeight_CustomTextAnimationFactory = this.scaleProperties.scaleHeight;
         @this.animationBehaviorFactory_CustomTextAnimationFactory = animationBehaviorFactory;
-        @this.font = Font::getFont(Font::FACE_SYSTEM, Font::STYLE_PLAIN, this.initScaleHeight_CustomTextAnimationFactory);
+        @this.font = Font::getFont_jstatic(Font::FACE_SYSTEM, Font::STYLE_PLAIN, this.initScaleHeight_CustomTextAnimationFactory);
         return this;
     }
     

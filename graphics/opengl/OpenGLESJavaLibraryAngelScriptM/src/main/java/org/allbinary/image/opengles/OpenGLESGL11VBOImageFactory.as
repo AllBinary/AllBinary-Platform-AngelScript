@@ -1,0 +1,33 @@
+/*
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ */
+// Generated Code Do Not Modify
+// package org.allbinary.image.opengles
+
+class OpenGLESGL11VBOImageFactory : OpenGLImageFactory
+{
+
+    OpenGLESGL11VBOImageFactory@ jinit_OpenGLESGL11VBOImageFactory()
+    {
+        this.jinit_OpenGLImageFactory();
+        return this;
+    }
+    
+
+    Image@ getInstance(Image@ image, PlatformBitmapBaseFactory@ bitmapFactory, PlatformTextureBaseFactory@ textureFactory)
+    {
+        return OpenGLESGL10Image().jinit_OpenGLESGL10Image(image, bitmapFactory, textureFactory);
+    }
+}
+

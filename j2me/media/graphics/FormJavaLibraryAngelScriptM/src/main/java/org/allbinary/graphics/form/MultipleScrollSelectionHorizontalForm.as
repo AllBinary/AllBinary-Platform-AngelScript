@@ -130,5 +130,7 @@ namespace MultipleScrollSelectionHorizontalForm
         scrollSelectionForm.init(rectangle, formType);
         return scrollSelectionForm;
     }
+
+    PaintableForm@ createForm(string title, ABCustomItem@[]@ items, ItemPaintableFactory@ formPaintableFactory, int border, BasicColor@ backgroundBasicColor, BasicColor@ foregroundBasicColor) { return ScrollSelectionForm::createForm(title, items, formPaintableFactory, border, backgroundBasicColor, foregroundBasicColor); }
 }
 

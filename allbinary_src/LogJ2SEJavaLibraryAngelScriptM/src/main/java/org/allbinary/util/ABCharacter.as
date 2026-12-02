@@ -28,7 +28,7 @@ namespace ABCharacter
 {
     
 
-    string toString(uint16 ch)
+    string toString_jstatic(uint16 ch)
     {
         return jcharToString(ch);
     }

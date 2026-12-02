@@ -44,7 +44,7 @@ class ResourceRelativeRelationshipFactory : JObjectBase, ResourceRelativeRelatio
 
     BasicArrayList@ getResourceRelativeRelationshipList(string resource)
     {
-        JObject@ listCanBeNull = this.hashtable_ResourceRelativeRelationshipFactory.get(resource);
+        JObject@ listCanBeNull = this.hashtable_ResourceRelativeRelationshipFactory.get(jbox(resource));
         if (listCanBeNull is null) {
             return this.basicArrayListUtil_ResourceRelativeRelationshipFactory.getImmutableInstance();
         }
@@ -59,7 +59,7 @@ class ResourceRelativeRelationshipFactory : JObjectBase, ResourceRelativeRelatio
             @list = BasicArrayListD().jinit_BasicArrayListD();
         }
         list.add(hardPoint);
-        this.hashtable_ResourceRelativeRelationshipFactory.put(resource, list);
+        this.hashtable_ResourceRelativeRelationshipFactory.put(jbox(resource), list);
     }
     
 
