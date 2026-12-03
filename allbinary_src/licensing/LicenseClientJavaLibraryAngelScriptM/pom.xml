@@ -169,6 +169,58 @@
             <optional>true</optional>
         </dependency>
 
+        <!-- AngelScript: (added to RemoteXmlRpcJavaLibraryAngelScript) of microemu-midp-for-polyglotAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.microemu</groupId>
+            <artifactId>microemu-midp-for-polyglotAngelScript</artifactId>
+            <version>2.0.4</version>
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to RemoteXmlRpcJavaLibraryAngelScript) of TempBaseJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TempBaseJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to RemoteXmlRpcJavaLibraryAngelScript) of NoHardwareJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoHardwareJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to RemoteXmlRpcJavaLibraryAngelScript) of ThreadJ2MELibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ThreadJ2MELibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to RemoteXmlRpcJavaLibraryAngelScript) of GameConfigurationJ2MEJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameConfigurationJ2MEJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to RemoteXmlRpcJavaLibraryAngelScript) of TempJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TempJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
     </dependencies>
 
     <build>

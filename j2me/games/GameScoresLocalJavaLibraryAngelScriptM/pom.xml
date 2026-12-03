@@ -94,6 +94,285 @@
         </dependency>
         -->
 
+        <!-- AngelScript: (added to GameScoresBaseJavaLibraryAngelScript) of J2MEOnlyJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEOnlyJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to GameScoresBaseJavaLibraryAngelScript) of TempBaseJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TempBaseJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to GameScoresBaseJavaLibraryAngelScript) of GameConfigurationJ2MEJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameConfigurationJ2MEJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to GameScoresBaseJavaLibraryAngelScript) of TempJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TempJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to GameScoresBaseJavaLibraryAngelScript) of NoHardwareJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoHardwareJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to GameScoresBaseJavaLibraryAngelScript) of ThreadJ2MELibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ThreadJ2MELibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to GameScoresBaseJavaLibraryAngelScript) of OpenGLESBaseJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLESBaseJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to GameScoresBaseJavaLibraryAngelScript) of TouchJ2MENoneJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TouchJ2MENoneJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to GameScoresBaseJavaLibraryAngelScript) of OpenGLNoneJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLNoneJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to GameScoresBaseJavaLibraryAngelScript) of ApplicationStatisticsJ2MELibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ApplicationStatisticsJ2MELibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to GameScoresBaseJavaLibraryAngelScript) of NoSystemJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoSystemJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to GameScoresBaseJavaLibraryAngelScript) of OpenGLNoneOtherJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLNoneOtherJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to GameScoresBaseJavaLibraryAngelScript) of NullCustomUIPreJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NullCustomUIPreJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to GameScoresBaseJavaLibraryAngelScript) of J2MEForJ2MEJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEForJ2MEJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to GameScoresBaseJavaLibraryAngelScript) of GameResourceNoneJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary.game</groupId>
+            <artifactId>GameResourceNoneJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to GameScoresBaseJavaLibraryAngelScript) of PCResourceLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>PCResourceLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to GameScoresBaseJavaLibraryAngelScript) of ImageCacheJ2MEJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ImageCacheJ2MEJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to GameScoresBaseJavaLibraryAngelScript) of ProgressJ2MEJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ProgressJ2MEJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to TempJavaLibraryAngelScript) of LogJ2MEJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>LogJ2MEJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to OpenGLESBaseJavaLibraryAngelScript) of GameConfigurationJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameConfigurationJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to PCResourceLibraryAngelScript) of J2MEUtilJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEUtilJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to GameScoresBaseJavaLibraryAngelScript) of GameInputPersistanceLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameInputPersistanceLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to GameScoresBaseJavaLibraryAngelScript) of GameInputPCJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameInputPCJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to GameScoresBaseJavaLibraryAngelScript) of NotDeviceSpecificNoMediaMIDP1LibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NotDeviceSpecificNoMediaMIDP1LibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to GameScoresBaseJavaLibraryAngelScript) of NullCustomUIJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NullCustomUIJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to GameScoresBaseJavaLibraryAngelScript) of NoGyroSensorJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoGyroSensorJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to GameScoresBaseJavaLibraryAngelScript) of AnimationLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>AnimationLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to GameScoresBaseJavaLibraryAngelScript) of FormJMEJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>FormJMEJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to GameScoresBaseJavaLibraryAngelScript) of MotionGestureBaseJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>MotionGestureBaseJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to GameScoresBaseJavaLibraryAngelScript) of GameInputPCMotionJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameInputPCMotionJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AngelScript: (added to GameScoresBaseJavaLibraryAngelScript) of NoSWTJavaLibraryAngelScript is used by a dependency (an optional dependency of a dependency is not transitive, and the AngelScript module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoSWTJavaLibraryAngelScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
     </dependencies>
 
     <!-- Planned language build: PlannedLanguagePomBuildUpdater -->

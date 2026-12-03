@@ -170,7 +170,7 @@ class TrueTypeFontUtil : TrueTypeFontUtilBase
             if (this.characterArray[0] == uint16(' ')) {
                 this._characterWidth[index] = (fontSize / 4);
             } else {
-                int shortPatternIndex = this.shortPattern.indexOf(this.characterArray[0]);
+                int shortPatternIndex = String::indexOf(this.shortPattern, this.characterArray[0]);
                 int w = int(jdoubleToInt((this.widthFloatArray_TrueTypeFontUtil[shortPatternIndex] / 75.0f))) + 19;
                 this._characterWidth[index] = w;
                 if (this.characterArray[0] == uint16('.') || this.characterArray[0] == uint16('1')) {

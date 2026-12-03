@@ -115,12 +115,12 @@ class OpenGLESGL10Image_j1 : OpenGLESImageDraw
             this.regionRectangleFloatArray[4] = this.regionRectangleFloatArray[1];
             this.regionRectangleFloatArray[9] = this.regionRectangleFloatArray[3];
             this.regionRectangleFloatArray[10] = this.regionRectangleFloatArray[7];
-            this.regionTextureRectangleFloatArray[0] = x_src / imageWidth;
-            this.regionTextureRectangleFloatArray[1] = (y_src + height) / imageHeight;
-            this.regionTextureRectangleFloatArray[2] = (x_src + width) / imageWidth;
+            this.regionTextureRectangleFloatArray[0] = x_src / float(imageWidth);
+            this.regionTextureRectangleFloatArray[1] = (y_src + height) / float(imageHeight);
+            this.regionTextureRectangleFloatArray[2] = (x_src + width) / float(imageWidth);
             this.regionTextureRectangleFloatArray[3] = this.regionTextureRectangleFloatArray[1];
             this.regionTextureRectangleFloatArray[4] = this.regionTextureRectangleFloatArray[0];
-            this.regionTextureRectangleFloatArray[5] = y_src / imageHeight;
+            this.regionTextureRectangleFloatArray[5] = y_src / float(imageHeight);
             this.regionTextureRectangleFloatArray[6] = this.regionTextureRectangleFloatArray[2];
             this.regionTextureRectangleFloatArray[7] = this.regionTextureRectangleFloatArray[5];
             float u_center = (this.regionTextureRectangleFloatArray[0] + this.regionTextureRectangleFloatArray[2]) / 2.0f;

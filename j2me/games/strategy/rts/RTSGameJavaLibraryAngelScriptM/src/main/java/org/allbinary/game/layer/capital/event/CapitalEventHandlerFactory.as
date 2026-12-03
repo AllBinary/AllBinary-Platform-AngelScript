@@ -33,8 +33,10 @@ namespace CapitalEventHandlerFactory
         if (jclinitDone) { return; }
         jclinitDone = true;
         @jcell_capitalEventHandlerArray = array<CapitalEventHandler@>(10);
+        {
         for (int index = int(CapitalEventHandlerFactory::capitalEventHandlerArray.length()) - 1; index >= 0; index--) {
             @CapitalEventHandlerFactory::capitalEventHandlerArray[index] = CapitalEventHandler().jinit_CapitalEventHandler();
+        }
         }
     }
 

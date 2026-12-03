@@ -53,7 +53,7 @@ class NullShaderComposite_j1 : NullShaderComposite
 {
     NullShaderComposite@ jouter;
 
-    NullShaderComposite_j1@ jinit_NullShaderComposite_j1(NullShaderComposite@ jouter, string jsuper1, JObject@ jsuper2, JObject@ jsuper3, JObject@ jsuper4, JObject@ jsuper5, JObject@ jsuper6, JObject@ jsuper7, JObject@ jsuper8)
+    NullShaderComposite_j1@ jinit_NullShaderComposite_j1(NullShaderComposite@ jouter, string jsuper1, Shader@[]@ jsuper2, JObject@ jsuper3, JObject@ jsuper4, JObject@ jsuper5, JObject@ jsuper6, JObject@ jsuper7, JObject@ jsuper8)
     {
         @this.jouter = jouter;
         this.jinit_NullShaderComposite(jsuper1, jsuper2, jsuper3, jsuper4, jsuper5, jsuper6, jsuper7, jsuper8);
