@@ -124,7 +124,7 @@ class TrueTypeFontUtil : TrueTypeFontUtilBase
         int x = 0;
         int y = 0;
         for (int index = 0; index < this.size; index++) {
-            this.characterArray[0] = this.pattern.charAt(index);
+            this.characterArray[0] = String::charAt(this.pattern, index);
             this._characterWidth[index] = bounds.getMaxX();
             if (bounds.getMaxY() - bounds.getPoint().getX() > biggestHeight) {
                 biggestHeight = bounds.getMaxY() - bounds.getPoint().getX();
@@ -166,7 +166,7 @@ class TrueTypeFontUtil : TrueTypeFontUtilBase
     {
         CommonStrings@ commonStrings = CommonStrings::getInstance();
         for (int index = 0; index < this.size; index++) {
-            this.characterArray[0] = this.pattern.charAt(index);
+            this.characterArray[0] = String::charAt(this.pattern, index);
             if (this.characterArray[0] == uint16(' ')) {
                 this._characterWidth[index] = (fontSize / 4);
             } else {
