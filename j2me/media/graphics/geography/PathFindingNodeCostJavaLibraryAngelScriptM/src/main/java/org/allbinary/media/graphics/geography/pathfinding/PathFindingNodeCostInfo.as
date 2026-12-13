@@ -99,5 +99,11 @@ class PathFindingNodeCostInfo : JObjectBase, Comparable
         stringBuffer.appendlong(this.totalCostP);
         return stringBuffer.toString();
     }
+
+    // Comparable bridge
+    int compareTo(JObject@ jother)
+    {
+        return this.compareTo(cast<PathFindingNodeCostInfo>(jother));
+    }
 }
 

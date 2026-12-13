@@ -168,7 +168,7 @@ class RTSLayerUtil : JObjectBase
         layerManager.setGeographicMapInterface(array<BasicGeographicMap@> = {baseRaceTrackGeographicMap});
         hashtable.put(AllBinaryGameLayerManager::ID, layerManager);
         hashtable.put(jbox(DirectionFactory::getInstance().NAME), DirectionFactory::getInstance().LEFT);
-        hashtable.put(this.groupCommonFactory_RTSLayerUtil.ID, BasicGroupFactory::getInstance().NONE_ARRAY);
+        hashtable.put(this.groupCommonFactory_RTSLayerUtil.ID, jboxRef(ref(@BasicGroupFactory::getInstance().NONE_ARRAY)));
         return hashtable;
     }
 }

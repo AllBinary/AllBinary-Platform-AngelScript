@@ -82,7 +82,7 @@ class OpenGLESGL10Image_j1 : OpenGLESImageDraw
     OpenGLESGL10Image@ jouter;
     GLUtil@ glUtil;
     DisplayInfoSingleton@ displayInfoSingleton;
-    FloatBuffer@ textureVertexFloatBuffer;
+    FloatBuffer@ textureVertexFloatBuffer_OpenGLESGL10Image;
     float[]@ regionTextureRectangleFloatArray;
     FloatBuffer@ regionTextureVertexFloatBuffer;
     float[]@ regionRectangleFloatArray;

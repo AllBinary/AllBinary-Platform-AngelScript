@@ -47,12 +47,12 @@ class ImageRotationUtil : JObjectBase
                 PreLogUtil::put("OpenGL but image is: " + jstr(image) + " type: " + jstr(image.getType()), this, "rotateImage");
             }
         }
-        SwtImage@ originalSwtImage = (cast<Image>(originalImage2.getImage()));
+        SwtImage@ originalSwtImage = (cast<SwtImage>(originalImage2.getImage()));
         SwtGC@ gc = null;
         SwtImage@ copySwtImage = null;
         if (image.isMutable()) {
             MicroemuSwtMutableImage@ swtImage = cast<MicroemuSwtMutableImage>(image);
-            @copySwtImage = cast<Image>(swtImage.getImage());
+            @copySwtImage = cast<SwtImage>(swtImage.getImage());
             @gc = swtImage.getGc();
             this.imageSwtRotationUtil_ImageRotationUtil.rotateImage(originalSwtImage, copySwtImage, gc, totalAngle);
         } else {

@@ -15,7 +15,7 @@ class PGUtil : JObjectBase
         FixedPoint@ fixedPoint = FixedPoint::getInstance();
         int steps = 10;
         for (int i = 1; i <= steps; i++) {
-            int t = fixedPoint.div(fixedPoint.toFixed(double(i)), fixedPoint.toFixed(steps));
+            int t = fixedPoint.div(fixedPoint.toFixed(double(i)), fixedPoint.toFixed(float(steps)));
             int mt = fixedPoint.ONE - t;
             int mt3 = fixedPoint.mul(fixedPoint.mul(mt, mt), mt);
             int mt2t3 = 3 * fixedPoint.mul(fixedPoint.mul(mt, mt), t);

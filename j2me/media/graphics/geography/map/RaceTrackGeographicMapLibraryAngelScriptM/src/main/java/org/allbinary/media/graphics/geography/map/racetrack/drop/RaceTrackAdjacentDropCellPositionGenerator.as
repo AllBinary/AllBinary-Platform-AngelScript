@@ -86,7 +86,7 @@ class RaceTrackAdjacentDropCellPositionGenerator : RaceTrackDropCellPositionGene
             JObject@ objectCanBeNull = this.hashtable_RaceTrackAdjacentDropCellPositionGenerator.get(this.groupCommonFactory_RaceTrackAdjacentDropCellPositionGenerator.ID);
             if (objectCanBeNull !is null) {
             } else {
-                this.hashtable_RaceTrackAdjacentDropCellPositionGenerator.put(this.groupCommonFactory_RaceTrackAdjacentDropCellPositionGenerator.ID, BasicGroupFactory::getInstance().NONE_ARRAY);
+                this.hashtable_RaceTrackAdjacentDropCellPositionGenerator.put(this.groupCommonFactory_RaceTrackAdjacentDropCellPositionGenerator.ID, jboxRef(ref(@BasicGroupFactory::getInstance().NONE_ARRAY)));
             }
             this.hashtable_RaceTrackAdjacentDropCellPositionGenerator.put(jbox(DirectionFactory::getInstance().NAME), direction);
             GPoint@ point = randomGeographicMapCellPosition.getPoint();

@@ -18,14 +18,14 @@
 //Many devices don't support this even though it is supposed to
 class OpenGLESGL11ExtImage : OpenGLESImage
 {
-    // logUtil is the field of OpenGLESImage
+    LogUtil@ logUtil_OpenGLESGL11ExtImage;
     int a_OpenGLESGL11ExtImage;
     int[]@ rectangle_OpenGLESGL11ExtImage;
 
     // Java field initializers run after the super constructor
     void jfields_OpenGLESGL11ExtImage()
     {
-    @this.logUtil = LogUtil::getInstance();
+    @this.logUtil_OpenGLESGL11ExtImage = LogUtil::getInstance();
     
     
     }
@@ -44,13 +44,13 @@ class OpenGLESGL11ExtImage : OpenGLESImage
     void onDisplayChangeEvent(DisplayChangeEvent@ displayChangeEvent)
     {
         try {
-            this.logUtil.putF(this.commonStrings.START, this, "onResize");
+            this.logUtil_OpenGLESGL11ExtImage.putF(this.commonStrings.START, this, "onResize");
             this.a_OpenGLESGL11ExtImage = DisplayInfoSingleton::getInstance().getLastHeight() - this.getHeight();
         } catch {
             Throwable@ jex0 = jcatch();
             if (cast<Exception>(jex0) !is null) {
                 Exception@ e = cast<Exception>(jex0);
-            this.logUtil.put(this.commonStrings.EXCEPTION, this, "onResize", e);
+            this.logUtil_OpenGLESGL11ExtImage.put(this.commonStrings.EXCEPTION, this, "onResize", e);
             }
             else { jthrow(jex0); }
         }

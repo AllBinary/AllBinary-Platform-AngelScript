@@ -42,7 +42,7 @@ namespace GenericTrackingLayerCircularStaticPool
     void set_SINGLETON(GenericTrackingLayerCircularStaticPool@ value) property { jclinit(); @jcell_SINGLETON = value; }
     
 
-    GenericTrackingLayerCircularStaticPool@ getInstance()
+    GenericTrackingLayerCircularStaticPool@ getInstance_jstatic()
     {
         return GenericTrackingLayerCircularStaticPool::SINGLETON;
     }

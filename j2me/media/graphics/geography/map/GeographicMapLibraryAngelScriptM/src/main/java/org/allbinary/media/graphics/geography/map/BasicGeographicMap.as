@@ -183,7 +183,7 @@ class BasicGeographicMap : SimpleGeographicMap, GeographicMapInterface
                 int x = xPortion * index;
                 int y = yPortion * index;
                 @cellPositionArray[index][index2] = this.getCellPositionAtXY(x, y);
-                if (currentCellPositionArray[index][index2] != cellPositionArray[index][index2]) {
+                if (currentCellPositionArray[index][index2] !is cellPositionArray[index][index2]) {
                     hasChanged = true;
                 }
             }

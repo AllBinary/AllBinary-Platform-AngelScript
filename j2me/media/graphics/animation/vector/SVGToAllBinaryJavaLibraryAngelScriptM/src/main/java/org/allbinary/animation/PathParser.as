@@ -39,7 +39,7 @@ namespace PathParser
             tokens.add(jbox(sb.toString()));
         }
         string[]@ res = array<string>(tokens.size());
-        tokens.toArrayType(res);
+        jfillStrings(res, tokens.toArray());
         return res;
     }
     

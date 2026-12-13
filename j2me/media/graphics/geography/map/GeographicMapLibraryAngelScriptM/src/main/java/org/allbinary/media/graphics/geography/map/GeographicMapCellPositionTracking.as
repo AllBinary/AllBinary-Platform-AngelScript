@@ -51,7 +51,7 @@ class GeographicMapCellPositionTracking : JObjectBase
 
     bool updateStart(AllBinaryGameCanvasInterface@ gameCanvasInterface, AllBinaryLayer@ layer)
     {
-        if (gameCanvasInterface !is SimpleGeographicMapCellPositionFactory::NULL_GEOGRAPHIC_MAP_CELL_POSITION) {
+        if (cast<JObject>(gameCanvasInterface) !is cast<JObject>(SimpleGeographicMapCellPositionFactory::NULL_GEOGRAPHIC_MAP_CELL_POSITION)) {
             GeographicMapCompositeInterface@ geographicMapCompositeInterface = cast<GeographicMapCompositeInterface>(gameCanvasInterface.getLayerManager());
             BasicGeographicMap@ geographicMapInterface = geographicMapCompositeInterface.getGeographicMapInterface()[0];
             @this.newGeographicMapCellPosition_GeographicMapCellPositionTracking = geographicMapInterface.getCellPositionAtXY(layer.getXP() + layer.getHalfWidth(), layer.getYP() + layer.getHalfHeight());

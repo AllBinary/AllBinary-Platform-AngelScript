@@ -63,7 +63,7 @@ class UnitWaypointBehavior2 : UnitWaypointBehavior
         @this.progressTimeDelayHelper_UnitWaypointBehavior2 = TimeDelayHelper().jinit_TimeDelayHelper(5000);
         @this.wanderPathsList_UnitWaypointBehavior2 = BasicArrayListD().jinit_BasicArrayListD();
         Features@ features = Features::getInstance();
-        @this.waypointPathRunnable_UnitWaypointBehavior2 = (J2MEUtil::isHTML() ? MultipassWaypointPathRunnable().jinit_MultipassWaypointPathRunnable() : WaypointPathRunnable().jinit_WaypointPathRunnable());
+        @this.waypointPathRunnable_UnitWaypointBehavior2 = (J2MEUtil::isHTML() ? cast<WaypointPathRunnableBase>(MultipassWaypointPathRunnable().jinit_MultipassWaypointPathRunnable()) : cast<WaypointPathRunnableBase>(WaypointPathRunnable().jinit_WaypointPathRunnable()));
         return this;
     }
     
@@ -202,7 +202,7 @@ class UnitWaypointBehavior2 : UnitWaypointBehavior
                 this.clearTarget();
                 return;
             }
-            if (this.currentTargetLayerInterfaceP is this.waypointPathRunnable_UnitWaypointBehavior2.getTargetLayer()) {
+            if (cast<JObject>(this.currentTargetLayerInterfaceP) is cast<JObject>(this.waypointPathRunnable_UnitWaypointBehavior2.getTargetLayer())) {
                 this.associatedAdvancedRTSGameLayer.waypoint2LogHelperP.setTargetPathIgnoreNewPath(this.associatedAdvancedRTSGameLayer, this);
                 this.insertWaypoint(0, this.currentTargetLayerInterfaceP);
                 this.setRandomGeographicMapCellHistory(this.waypointPathsListP);

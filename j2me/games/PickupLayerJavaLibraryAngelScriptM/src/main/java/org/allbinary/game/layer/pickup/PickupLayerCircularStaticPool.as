@@ -51,7 +51,7 @@ namespace PickupLayerCircularStaticPool
     void set_SINGLETON(PickupLayerCircularStaticPool@ value) property { jclinit(); @jcell_SINGLETON = value; }
     
 
-    PickupLayerCircularStaticPool@ getInstance()
+    PickupLayerCircularStaticPool@ getInstance_jstatic()
     {
         return PickupLayerCircularStaticPool::SINGLETON;
     }

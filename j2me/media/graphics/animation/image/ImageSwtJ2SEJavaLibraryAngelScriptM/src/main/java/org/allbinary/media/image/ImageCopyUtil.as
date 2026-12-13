@@ -239,7 +239,7 @@ class ImageCopyUtil : JObjectBase
         }
         Image@ image = this.createImageWH(originalImage, newWidth, newHeight, true);
         if (image.isMutable()) {
-            SwtImageData@ originalImageData = (cast<Image>(originalImage.getImage())).getImageData();
+            SwtImageData@ originalImageData = (cast<SwtImage>(originalImage.getImage())).getImageData();
             MicroemuSwtMutableImage@ mutableImage2 = cast<MicroemuSwtMutableImage>(image);
             int halfWidthDelta = (newWidth - originalImage.getWidth()) / 2;
             int halfHeightDelta = (newHeight - originalImage.getHeight()) / 2;
@@ -255,11 +255,11 @@ class ImageCopyUtil : JObjectBase
                     newPixelArray[index + (index2 * width)] = originalPixelArray[(index - halfWidthDelta) + ((index2 - halfHeightDelta) * width)];
                 }
             }
-            (cast<Image>(mutableImage2.getImage())).getImageData().setPixels(0, 0, image.getWidth(), newPixelArray, 0);
+            (cast<SwtImage>(mutableImage2.getImage())).getImageData().setPixels(0, 0, image.getWidth(), newPixelArray, 0);
             return image;
         } else {
             MicroemuSwtImmutableImage@ originalImmutableImage = cast<MicroemuSwtImmutableImage>(image);
-            SwtImageData@ originalImageData = (cast<Image>(originalImage.getImage())).getImageData();
+            SwtImageData@ originalImageData = (cast<SwtImage>(originalImage.getImage())).getImageData();
             int halfWidthDelta = (newWidth - originalImage.getWidth()) / 2;
             int halfHeightDelta = (newHeight - originalImage.getHeight()) / 2;
             int[]@ originalPixelArray = array<int>(originalImage.getWidth() * originalImage.getHeight());
@@ -274,7 +274,7 @@ class ImageCopyUtil : JObjectBase
                     newPixelArray[index + (index2 * width)] = originalPixelArray[(index - halfWidthDelta) + ((index2 - halfHeightDelta) * width)];
                 }
             }
-            (cast<Image>(originalImmutableImage.getImage())).getImageData().setPixels(0, 0, image.getWidth(), newPixelArray, 0);
+            (cast<SwtImage>(originalImmutableImage.getImage())).getImageData().setPixels(0, 0, image.getWidth(), newPixelArray, 0);
             return image;
         }
         return null;

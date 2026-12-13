@@ -77,6 +77,12 @@ class PathFindingNodeCost : PathFindingNode, Comparable
         }
         return stringBuffer.toString();
     }
+
+    // Comparable bridge
+    int compareTo(JObject@ jother)
+    {
+        return this.compareTo(cast<PathFindingNodeCost>(jother));
+    }
 }
 
 namespace PathFindingNodeCost

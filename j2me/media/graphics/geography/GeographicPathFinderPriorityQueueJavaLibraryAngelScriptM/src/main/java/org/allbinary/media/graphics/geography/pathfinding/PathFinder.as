@@ -151,7 +151,7 @@ class PathFinder : GeographicPathFinderBase
         PathFindingNodeCost@ targetNode = this.costArray_PathFinder[target.getColumn()][target.getRow()];
         PathFindingNodeCost@ current;
         do {
-            @current = this.openPriorityQueue_PathFinder.poll();
+            @current = cast<PathFindingNodeCost>(this.openPriorityQueue_PathFinder.poll());
             this.closedSet_PathFinder.add(current);
             if (current.equals(targetNode)) {
                 return this.extractPath(start, current);
@@ -219,7 +219,7 @@ class PathFinder : GeographicPathFinderBase
         PathFindingNodeCost@ current;
         int total = 0;
         do {
-            @current = this.openPriorityQueue_PathFinder.poll();
+            @current = cast<PathFindingNodeCost>(this.openPriorityQueue_PathFinder.poll());
             this.closedSet_PathFinder.add(current);
             if (current.equals(targetNode)) {
                 return this.extractPath(start, current);

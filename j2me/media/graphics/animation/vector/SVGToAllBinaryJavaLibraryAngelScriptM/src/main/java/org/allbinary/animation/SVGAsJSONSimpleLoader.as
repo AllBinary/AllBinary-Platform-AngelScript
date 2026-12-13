@@ -171,13 +171,13 @@ class SVGAsJSONSimpleLoader : JObjectBase
 
     void addPoint(BasicArrayList@ pointVector, int x, int y)
     {
-        pointVector.add(array<int> = {x, y});
+        pointVector.add(jbox(array<int> = {x, y}));
     }
     
 
     void addSeparator(BasicArrayList@ pointVector)
     {
-        pointVector.add(array<int> = {this.SHAPE_SEPARATOR_SVGAsJSONSimpleLoader[0], this.SHAPE_SEPARATOR_SVGAsJSONSimpleLoader[1]});
+        pointVector.add(jbox(array<int> = {this.SHAPE_SEPARATOR_SVGAsJSONSimpleLoader[0], this.SHAPE_SEPARATOR_SVGAsJSONSimpleLoader[1]}));
     }
     
 

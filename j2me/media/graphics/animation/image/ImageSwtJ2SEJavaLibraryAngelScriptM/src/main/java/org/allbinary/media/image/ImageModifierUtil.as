@@ -46,10 +46,10 @@ class ImageModifierUtil : JObjectBase
         SwtImage@ newBufferedImage;
         if (image.isMutable()) {
             MicroemuSwtMutableImage@ swtImage = cast<MicroemuSwtMutableImage>(image);
-            @newBufferedImage = cast<Image>(swtImage.getImage());
+            @newBufferedImage = cast<SwtImage>(swtImage.getImage());
         } else {
             MicroemuSwtImmutableImage@ swtImage = cast<MicroemuSwtImmutableImage>(image);
-            @newBufferedImage = cast<Image>(swtImage.getImage());
+            @newBufferedImage = cast<SwtImage>(swtImage.getImage());
         }
         int16 r = basicColor.red;
         int16 g = basicColor.green;
@@ -94,10 +94,10 @@ class ImageModifierUtil : JObjectBase
         SwtImage@ newBufferedImage;
         if (image.isMutable()) {
             MicroemuSwtMutableImage@ swtImage = cast<MicroemuSwtMutableImage>(image);
-            @newBufferedImage = cast<Image>(swtImage.getImage());
+            @newBufferedImage = cast<SwtImage>(swtImage.getImage());
         } else {
             MicroemuSwtImmutableImage@ swtImage = cast<MicroemuSwtImmutableImage>(image);
-            @newBufferedImage = cast<Image>(swtImage.getImage());
+            @newBufferedImage = cast<SwtImage>(swtImage.getImage());
         }
         float MAX = 255.0f;
         float r = (float(basicColor.red)) / MAX;
@@ -144,10 +144,10 @@ class ImageModifierUtil : JObjectBase
         SwtImage@ newBufferedImage;
         if (image.isMutable()) {
             MicroemuSwtMutableImage@ swtImage = cast<MicroemuSwtMutableImage>(image);
-            @newBufferedImage = cast<Image>(swtImage.getImage());
+            @newBufferedImage = cast<SwtImage>(swtImage.getImage());
         } else {
             MicroemuSwtImmutableImage@ swtImage = cast<MicroemuSwtImmutableImage>(image);
-            @newBufferedImage = cast<Image>(swtImage.getImage());
+            @newBufferedImage = cast<SwtImage>(swtImage.getImage());
         }
         newBufferedImage.getImageData().alpha = alpha;
     }

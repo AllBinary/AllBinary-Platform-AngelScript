@@ -97,7 +97,7 @@ namespace BasicTopViewGeographicMapCellType
     BasicTopViewGeographicMapCellType@ createType(string name, int type, int cost)
     {
         BasicArrayList@ types = BasicArrayListS().jinit_BasicArrayListS(1);
-        types.add(type);
+        types.add(Integer::valueOf(type));
         return BasicTopViewGeographicMapCellType().jinit_BasicTopViewGeographicMapCellType(name, types, cost);
     }
 }

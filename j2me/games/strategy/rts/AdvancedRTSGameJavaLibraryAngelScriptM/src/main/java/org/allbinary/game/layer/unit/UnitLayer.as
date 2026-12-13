@@ -128,12 +128,12 @@ class UnitLayer : AdvancedRTSGameLayer, BuildingEventListenerInterface, Tracking
     void updateWaypointBehavior(BasicGeographicMap@ geographicMapInterface)
     {
         ABHashtable@ hashtable = StdUtil::getInstance().createHashtable();
-        hashtable.put(this.groupCommonFactory_UnitLayer.ID, this.getGroupInterface());
+        hashtable.put(this.groupCommonFactory_UnitLayer.ID, jboxRef(ref(@this.getGroupInterface())));
         hashtable.put(ABLayer::ID, this);
         hashtable.put(AllBinaryGameLayerManager::ID, this.allBinaryGameLayerManagerP);
         this.setWaypointBehavior(UnitWaypointBehavior2().jinit_UnitWaypointBehavior2(this, cast<AdvancedRTSGameLayer>(this.waypointLayerInterfaceFactoryInterface_UnitLayer.getNextInstance(hashtable, this.x, this.y, this.z))));
         Features@ features = Features::getInstance();
-        WaypointBase@ waypoint = (J2MEUtil::isHTML() ? MultipassNoCacheWaypoint().jinit_MultipassNoCacheWaypoint(this, AttackSound::getInstance()) : NoCacheWaypoint().jinit_NoCacheWaypoint(this, AttackSound::getInstance()));
+        WaypointBase@ waypoint = (J2MEUtil::isHTML() ? cast<WaypointBase>(MultipassNoCacheWaypoint().jinit_MultipassNoCacheWaypoint(this, AttackSound::getInstance())) : cast<WaypointBase>(NoCacheWaypoint().jinit_NoCacheWaypoint(this, AttackSound::getInstance())));
         this.getWaypointBehavior().setWaypoint(waypoint);
         AdvancedRTSGameLayer::updateWaypointBehavior(geographicMapInterface);
         this.initRangeHack();
